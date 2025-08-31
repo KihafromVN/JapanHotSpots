@@ -14,7 +14,7 @@ const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
 
 let hotspotsData = {};
 
-fs.readFile('hotspots.json', 'utf8', (err, data) => {
+fs.readFile('public/hotspots.json', 'utf8', (err, data) => {
     if (err) {
         console.error(err);
         return;
